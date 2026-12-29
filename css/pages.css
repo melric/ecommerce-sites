@@ -137,3 +137,6 @@
 .nav.banner-stripe-space ~ .hero-banner ~ .page-main { margin-top: 0; }
 .nav.banner-stripe-space ~ .page-main { margin-top: 44px; }
 .nav.banner-stripe-space ~ .hero-banner { margin-top: 44px; }
+
+/* Placeholder logo, sized to match the site logo */
+.demo-logo { width: 100%; height: auto; fill: #4e5458; overflow: visible; }
