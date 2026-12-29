@@ -81,3 +81,19 @@ body {
     margin-top: 0;
   }
 }
+/* On tablets, set the hero text beside the bottle so the button stays readable */
+@media only screen and (min-width: 768px) and (max-width: 1080px) {
+  .hero-banner:not(.hero-banner__category) { position: relative; }
+  html body .hero-banner:not(.hero-banner__category) .hero-banner__content {
+    position: absolute;
+    left: 50%;
+    right: auto;
+    top: 50%;
+    margin: 0;
+    width: 48%;
+    transform: translateY(-50%);
+    grid-area: auto;
+    align-self: auto;
+  }
+  html body .hero-banner:not(.hero-banner__category) .md-hero__subtitle { padding: 0 1rem; }
+}
