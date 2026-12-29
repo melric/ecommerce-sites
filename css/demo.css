@@ -52,3 +52,12 @@ body {
 .cat-list .short-desc a:hover {
   text-decoration: underline;
 }
+
+/* "View All Products" link in the mobile menu */
+.mo-accordion__list .mo-view-all {
+  display: block;
+  padding: 0.7rem 3rem 0.7rem 5rem;
+  color: #4e5458;
+  font-weight: 700;
+  text-decoration: underline;
+}
