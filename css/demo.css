@@ -68,3 +68,16 @@ body {
   font-size: 1.2rem;
   letter-spacing: 0;
 }
+
+/* Homepage: keep the hero title below the header while the promo bar is open */
+@media only screen and (max-width: 1080px) {
+  .nav.banner-stripe-space ~ .hero-banner.banner-spacing { margin-top: 44px; }
+}
+/* On small screens, place the hero text from the top of the hero image, not the screen */
+@media only screen and (max-width: 768px) {
+  .hero-banner:not(.hero-banner__category) { position: relative; }
+  html body .hero-banner:not(.hero-banner__category) .hero-banner__content {
+    top: 28px;
+    margin-top: 0;
+  }
+}
