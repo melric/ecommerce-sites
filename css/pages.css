@@ -1,0 +1,134 @@
+/* Sign In, Create Account, Our Story, FAQ and Contact Us */
+.page-main {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 72px 24px 80px;
+  box-sizing: border-box;
+  color: #4e5458;
+  font-family: "gothambook";
+  font-size: 16px;
+  line-height: 1.6;
+}
+.page-main--narrow { max-width: 800px; }
+.page-main p { margin: 0 0 16px; }
+.page-main a { color: #042264; text-decoration: underline; }
+.page-main a:focus-visible,
+.page-main summary:focus-visible { outline: 3px solid #8fabcc; outline-offset: 3px; }
+
+.demo-wordmark {
+  display: inline-block;
+  color: #4e5458;
+  font: 400 20px/1.2 "gothambold";
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+.page-intro { max-width: 640px; margin: 0 auto 48px; text-align: center; }
+.page-title {
+  margin: 0 0 12px;
+  color: #042264;
+  font: 400 34px/1.2 "gothambold";
+  text-align: center;
+}
+.page-main .page-lead { margin-bottom: 32px; text-align: center; }
+.page-intro .page-lead { margin-bottom: 0; }
+
+/* Forms */
+.form-card {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 40px;
+  box-sizing: border-box;
+  background: #f1f5f9;
+}
+.form-card--wide { max-width: none; margin: 0; }
+.form-heading { margin-bottom: 24px; color: #042264; font: 400 22px/1.3 "gothambold"; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; }
+.form-field { margin-bottom: 20px; }
+.form-field label { display: block; margin-bottom: 6px; font: 400 14px/1.4 "gothammedium"; }
+.form-field input,
+.form-field textarea {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px;
+  box-sizing: border-box;
+  border: 1px solid #4e5458;
+  border-radius: 0;
+  background: #ffffff;
+  font: 400 16px/1.4 "gothambook";
+  resize: vertical;
+}
+.form-field input:disabled,
+.form-field textarea:disabled { background: #fafafa; cursor: not-allowed; }
+.page-main .form-note { font-size: 14px; }
+.form-card .addtocart-btn { min-height: 48px; background: #ffffff; font-size: 16px; }
+.form-card .addtocart-btn:disabled { cursor: not-allowed; }
+.form-card .addtocart-btn:disabled:hover { background: #ffffff; color: #4e5458; }
+.page-main .form-switch { margin: 24px 0 0; text-align: center; }
+
+/* Contact */
+.contact-grid { display: grid; grid-template-columns: 1fr 1.6fr; gap: 56px; align-items: start; }
+.contact-item { display: flex; gap: 20px; margin-bottom: 28px; }
+.contact-item img { width: 40px; height: 40px; object-fit: contain; flex: none; }
+.contact-item h2 { margin-bottom: 4px; color: #042264; font: 400 18px/1.3 "gothambold"; }
+.contact-item p { margin: 0; }
+
+/* Story */
+.story-row { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; margin-bottom: 64px; }
+.story-row img { display: block; width: 100%; height: auto; }
+.story-row--flip img { order: 2; }
+.story-title { margin-bottom: 16px; color: #042264; font: 400 26px/1.25 "gothambold"; }
+.story-values { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; padding: 40px; background: #f1f5f9; }
+.story-values h3 { margin-bottom: 8px; color: #042264; font: 400 18px/1.3 "gothambold"; }
+.story-values p { margin: 0; }
+
+/* FAQ */
+.faq-group { margin-bottom: 40px; }
+.faq-heading { margin-bottom: 12px; color: #042264; font: 400 22px/1.3 "gothambold"; }
+.faq-item { border-bottom: 1px solid #c2c2c2; }
+.faq-item summary {
+  position: relative;
+  padding: 18px 40px 18px 0;
+  font-family: "gothammedium";
+  cursor: pointer;
+  list-style: none;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: "";
+  position: absolute;
+  top: 26px;
+  right: 8px;
+  width: 12px;
+  height: 8px;
+  background: url("../images/arrowdown-icon.svg") no-repeat center / contain;
+}
+.faq-item[open] summary::after { transform: rotate(180deg); }
+
+.page-cta { margin-top: 48px; text-align: center; }
+.page-main .page-btn {
+  display: inline-block;
+  padding: 14px 32px;
+  border: 2px solid #4e5458;
+  background: #f1f5f9;
+  color: #4e5458;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.page-main .page-btn:hover { background: #4e5458; color: #ffffff; }
+
+@media only screen and (max-width: 768px) {
+  .page-main { padding: 48px 20px 56px; }
+  .page-title { font-size: 28px; }
+  .form-card { padding: 28px 20px; }
+  .contact-grid,
+  .story-row,
+  .story-values { grid-template-columns: 1fr; gap: 32px; }
+  .story-row--flip img { order: 0; }
+  .demo-wordmark { font-size: 16px; }
+}
+@media only screen and (max-width: 480px) {
+  .form-grid { grid-template-columns: 1fr; }
+}
