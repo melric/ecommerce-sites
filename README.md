@@ -8,7 +8,8 @@ Portfolio demo of a skincare e-commerce front end. This is not the official NEOS
 - `category.html`: category page with filters and a product grid
 - `product-page.html`: product page with gallery, results and reviews
 - `our-story.html`, `faq.html`: sample content pages
-- `sign-in.html`, `create-account.html`, `contact-us.html`: design samples with a placeholder brand. The fields are turned off and nothing is collected.
+- `contact-us.html`: design sample. The form is turned off and nothing is collected.
+- `sign-in.html`, `create-account.html`: design samples with a placeholder brand. The fields are turned off and nothing is collected.
 
 ## Built with
 
