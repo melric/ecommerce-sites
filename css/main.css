@@ -3226,7 +3226,7 @@ sup {
   width: 0;
 }
 .radio-cont input:checked ~ .checkradio {
-  background: url("/images/radio-click.svg") no-repeat;
+  background: url("../images/radio-click.svg") no-repeat;
 }
 .radio-cont .checkradio {
   position: absolute;
@@ -3234,7 +3234,7 @@ sup {
   left: 0;
   height: 20px;
   width: 20px;
-  background: url("/images/radio-empty.svg") no-repeat;
+  background: url("../images/radio-empty.svg") no-repeat;
   border-radius: 50%;
 }
 .radio-cont:hover input ~ .checkradio {

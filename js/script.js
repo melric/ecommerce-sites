@@ -241,7 +241,8 @@ $(document).ready(function(){
 });
 
 // PDP Changed Photo
-const thumbs=document.querySelector(".thumb-img").children;
+const thumbHolder=document.querySelector(".thumb-img");
+const thumbs=thumbHolder ? thumbHolder.children : [];
 function changeImage(event){
   document.querySelector(".pro-img").src=event.children[0].src
   

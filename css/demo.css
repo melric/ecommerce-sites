@@ -1,0 +1,43 @@
+/* Portfolio demo label */
+.demo-label {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9999;
+  padding: 10px 16px;
+  background: #ffd84d;
+  color: #1a1a1a;
+  font: 700 14px/1.35 Arial, sans-serif;
+  text-align: center;
+}
+body {
+  padding-bottom: 60px;
+}
+
+/* Mobile fixes */
+@media only screen and (max-width: 768px) {
+  /* Keep the promo bar on one line so it does not cover the header */
+  .banner-stripe {
+    font-size: min(2.35vw, 13px);
+    letter-spacing: 0;
+    white-space: nowrap;
+    text-align: left;
+    padding-left: 8px;
+    padding-right: 48px;
+  }
+  /* Readable text on the promo tiles */
+  .supporting-banner-block .dscptn_blck {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 12px;
+  }
+  /* Stop the review count and the sort label from overlapping */
+  .reviews-head {
+    height: auto;
+    flex-wrap: wrap;
+  }
+  .reviews-head .reviews-head__left,
+  .reviews-head .reviews-head__right {
+    width: 100%;
+  }
+}
