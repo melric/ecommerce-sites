@@ -41,3 +41,14 @@ body {
     width: 100%;
   }
 }
+
+/* Product description links keep the original text style */
+.cat-list .short-desc a {
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-decoration: none;
+}
+.cat-list .short-desc a:hover {
+  text-decoration: underline;
+}
