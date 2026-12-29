@@ -97,3 +97,23 @@ body {
   }
   html body .hero-banner:not(.hero-banner__category) .md-hero__subtitle { padding: 0 1rem; }
 }
+
+/* Cart icon count and "added to cart" message */
+.cart-box .cart-box__cont .counter { white-space: nowrap; }
+.cart-toast {
+  position: fixed;
+  right: 20px;
+  bottom: 76px;
+  z-index: 9998;
+  max-width: calc(100vw - 40px);
+  padding: 16px 20px;
+  box-sizing: border-box;
+  background: #042264;
+  color: #ffffff;
+  font: 400 15px/1.5 "gothambook";
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.2s, visibility 0.2s;
+}
+.cart-toast--open { visibility: visible; opacity: 1; }
+.cart-toast a { color: #ffffff; font-family: "gothambold"; text-decoration: underline; white-space: nowrap; }
