@@ -132,3 +132,8 @@
 @media only screen and (max-width: 480px) {
   .form-grid { grid-template-columns: 1fr; }
 }
+
+/* Make room for the promo bar while it is open */
+.nav.banner-stripe-space ~ .hero-banner ~ .page-main { margin-top: 0; }
+.nav.banner-stripe-space ~ .page-main { margin-top: 44px; }
+.nav.banner-stripe-space ~ .hero-banner { margin-top: 44px; }
