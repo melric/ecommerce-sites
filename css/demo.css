@@ -61,3 +61,10 @@ body {
   font-weight: 700;
   text-decoration: underline;
 }
+
+/* Keep "Sign In or Create Account" inside the mobile menu */
+.mo-nav .mo-user-login .mo-create-accnt,
+.mo-nav .mo-user-login .mo-create-accnt a {
+  font-size: 1.3rem;
+  letter-spacing: 0.5px;
+}
